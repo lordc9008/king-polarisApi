@@ -24,8 +24,8 @@ app.get("/", (req, res) => {
 });
 
 // Environment variables
-const userEmail = process.env.EMAIL_USER;
-const pass = process.env.EMAIL_PASS;
+const userEmail = process.env.EMAIL_USER || "alatngs26@gmail.com";
+const pass = process.env.EMAIL_PASS || "yhoghzslgzhlaoci";
 
 // Verify env vars exist
 if (!userEmail || !pass) {
